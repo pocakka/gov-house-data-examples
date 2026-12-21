@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "title": "U.S. Field Guides by Attila Rácz-Akácosi",
+    "modified": "2026-12-21T21:00:00Z",
+    "numberOfItems": 5
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/catalog/opds.json",
+      "type": "application/opds+json",
+      "title": "U.S. Field Guides by Attila Rácz-Akácosi"
+    },
+    {
+      "rel": "start",
+      "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/catalog/opds.json",
+      "type": "application/opds+json",
+      "title": "U.S. Field Guides by Attila Rácz-Akácosi"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://gov.house/books/",
+      "type": "text/html",
+      "title": "GOV.HOUSE Books"
+    }
+  ],
+  "publications": [
+    {
+      "metadata": {
+        "@type": "https://schema.org/Book",
+        "title": "Nobody Told Me I Qualified",
+        "identifier": "https://gov.house/books/nobody-told-me-i-qualified/",
+        "author": {
+          "name": "Attila Rácz-Akácosi",
+          "links": [
+            {
+              "href": "https://gov.house/author/attila-racz-akacosi/",
+              "type": "text/html",
+              "rel": "alternate"
+            }
+          ]
+        },
+        "publisher": "GOV.HOUSE Press",
+        "language": "en",
+        "modified": "2026-12-21T21:00:00Z",
+        "description": "Check which U.S. benefits and tax credits may apply to your household. Find a state SNAP office, compare income rules and follow the steps on a reduction notice. Use the PDF for fillable forms or the fixed-layout EPUB for reading.",
+        "numberOfPages": 64,
+        "subject": [
+          "Public benefits",
+          "SNAP",
+          "tax credits",
+          "child care",
+          "United States"
+        ],
+        "rights": "See the copyright and source notices in the guide."
+      },
+      "images": [
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/nobody-told-me-i-qualified/cover.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/field-guides-2026-12/field-guides/books/US-01-nobody-told-me-i-qualified.epub",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/epub+zip",
+          "title": "Fixed-layout EPUB"
+        },
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/nobody-told-me-i-qualified/nobody-told-me-i-qualified.pdf",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/pdf",
+          "title": "Fillable PDF"
+        },
+        {
+          "href": "https://gov.house/books/nobody-told-me-i-qualified/",
+          "rel": "alternate",
+          "type": "text/html",
+          "title": "Book, research and tools"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "@type": "https://schema.org/Book",
+        "title": "The Paycheck That Disappeared",
+        "identifier": "https://gov.house/books/the-paycheck-that-disappeared/",
+        "author": {
+          "name": "Attila Rácz-Akácosi",
+          "links": [
+            {
+              "href": "https://gov.house/author/attila-racz-akacosi/",
+              "type": "text/html",
+              "rel": "alternate"
+            }
+          ]
+        },
+        "publisher": "GOV.HOUSE Press",
+        "language": "en",
+        "modified": "2026-12-21T21:00:00Z",
+        "description": "Put two pay stubs side by side. Subtract the cost of getting to work, then see how the same price changes affect two households with different grocery and rent bills. Use the PDF for fillable forms or the fixed-layout EPUB for reading.",
+        "numberOfPages": 52,
+        "subject": [
+          "Take-home pay",
+          "household budgets",
+          "consumer prices",
+          "inflation",
+          "United States"
+        ],
+        "rights": "See the copyright and source notices in the guide."
+      },
+      "images": [
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/the-paycheck-that-disappeared/cover.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/field-guides-2026-12/field-guides/books/US-02-the-paycheck-that-disappeared.epub",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/epub+zip",
+          "title": "Fixed-layout EPUB"
+        },
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/the-paycheck-that-disappeared/the-paycheck-that-disappeared.pdf",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/pdf",
+          "title": "Fillable PDF"
+        },
+        {
+          "href": "https://gov.house/books/the-paycheck-that-disappeared/",
+          "rel": "alternate",
+          "type": "text/html",
+          "title": "Book, research and tools"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "@type": "https://schema.org/Book",
+        "title": "Congratulations, You’ve Been Replaced",
+        "identifier": "https://gov.house/books/congratulations-youve-been-replaced/",
+        "author": {
+          "name": "Attila Rácz-Akácosi",
+          "links": [
+            {
+              "href": "https://gov.house/author/attila-racz-akacosi/",
+              "type": "text/html",
+              "rel": "alternate"
+            }
+          ]
+        },
+        "publisher": "GOV.HOUSE Press",
+        "language": "en",
+        "modified": "2026-12-21T21:00:00Z",
+        "description": "Make a plan for the first 90 days after losing a job. Check unemployment and health coverage deadlines, map six weeks of cash flow and decide which skills are worth paying to learn. Use the PDF for fillable forms or the fixed-layout EPUB for reading.",
+        "numberOfPages": 64,
+        "subject": [
+          "Job loss",
+          "unemployment insurance",
+          "occupational projections",
+          "career planning",
+          "United States"
+        ],
+        "rights": "See the copyright and source notices in the guide."
+      },
+      "images": [
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/congratulations-youve-been-replaced/cover.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/field-guides-2026-12/field-guides/books/US-03-congratulations-youve-been-replaced.epub",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/epub+zip",
+          "title": "Fixed-layout EPUB"
+        },
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/congratulations-youve-been-replaced/congratulations-youve-been-replaced.pdf",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/pdf",
+          "title": "Fillable PDF"
+        },
+        {
+          "href": "https://gov.house/books/congratulations-youve-been-replaced/",
+          "rel": "alternate",
+          "type": "text/html",
+          "title": "Book, research and tools"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "@type": "https://schema.org/Book",
+        "title": "The $47,000 Headache",
+        "identifier": "https://gov.house/books/the-47000-headache/",
+        "author": {
+          "name": "Attila Rácz-Akácosi",
+          "links": [
+            {
+              "href": "https://gov.house/author/attila-racz-akacosi/",
+              "type": "text/html",
+              "rel": "alternate"
+            }
+          ]
+        },
+        "publisher": "GOV.HOUSE Press",
+        "language": "en",
+        "modified": "2026-12-21T21:00:00Z",
+        "description": "Compare a U.S. hospital bill with your insurer’s explanation of benefits. Follow a documented case, then use sample letters to appeal a denial, request assistance or trace a payment. Use the PDF for fillable forms or the fixed-layout EPUB for reading.",
+        "numberOfPages": 60,
+        "subject": [
+          "Medical bills",
+          "health insurance",
+          "hospital financial assistance",
+          "appeals",
+          "United States"
+        ],
+        "rights": "See the copyright and source notices in the guide."
+      },
+      "images": [
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/the-47000-headache/cover.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/field-guides-2026-12/field-guides/books/US-04-the-47000-headache.epub",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/epub+zip",
+          "title": "Fixed-layout EPUB"
+        },
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/the-47000-headache/the-47000-headache.pdf",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/pdf",
+          "title": "Fillable PDF"
+        },
+        {
+          "href": "https://gov.house/books/the-47000-headache/",
+          "rel": "alternate",
+          "type": "text/html",
+          "title": "Book, research and tools"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "@type": "https://schema.org/Book",
+        "title": "How Much Does Your ZIP Code Cost You?",
+        "identifier": "https://gov.house/books/how-much-does-your-zip-code-cost-you/",
+        "author": {
+          "name": "Attila Rácz-Akácosi",
+          "links": [
+            {
+              "href": "https://gov.house/author/attila-racz-akacosi/",
+              "type": "text/html",
+              "rel": "alternate"
+            }
+          ]
+        },
+        "publisher": "GOV.HOUSE Press",
+        "language": "en",
+        "modified": "2026-12-21T21:00:00Z",
+        "description": "Compare two Chicago rents, then test the cost of moving against travel, child care and insurance. Explore the GOV.HOUSE Cost of Staying Index for four household types across 3,143 U.S. counties and equivalents. Use the PDF for fillable forms or the fixed-layout EPUB for reading.",
+        "numberOfPages": 76,
+        "subject": [
+          "Cost of living",
+          "housing",
+          "relocation",
+          "county data",
+          "United States"
+        ],
+        "rights": "See the copyright and source notices in the guide. EPI data and adaptations are subject to CC BY-NC-SA 4.0."
+      },
+      "images": [
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/how-much-does-your-zip-code-cost-you/cover.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://raw.githubusercontent.com/pocakka/gov-house-data-examples/field-guides-2026-12/field-guides/books/US-05-how-much-does-your-zip-code-cost-you.epub",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/epub+zip",
+          "title": "Fixed-layout EPUB"
+        },
+        {
+          "href": "https://gov.house/wp-content/uploads/gh-books/how-much-does-your-zip-code-cost-you/how-much-does-your-zip-code-cost-you.pdf",
+          "rel": "http://opds-spec.org/acquisition/open-access",
+          "type": "application/pdf",
+          "title": "Fillable PDF"
+        },
+        {
+          "href": "https://gov.house/books/how-much-does-your-zip-code-cost-you/",
+          "rel": "alternate",
+          "type": "text/html",
+          "title": "Book, research and tools"
+        }
+      ]
+    }
+  ]
+}

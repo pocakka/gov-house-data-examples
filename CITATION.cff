@@ -1,0 +1,99 @@
+cff-version: 1.2.0
+message: Cite this software when using its calculations. For individual books, use
+  the corresponding references below.
+title: GOV.HOUSE Data Examples and U.S. Field Guide Research
+type: software
+authors:
+- given-names: Attila
+  family-names: Rácz-Akácosi
+  website: https://gov.house/author/attila-racz-akacosi/
+repository-code: https://github.com/pocakka/gov-house-data-examples
+url: https://gov.house/books/
+version: field-guides-2026-12
+date-released: '2026-12-21'
+references:
+- type: book
+  title: Nobody Told Me I Qualified
+  authors:
+  - given-names: Attila
+    family-names: Rácz-Akácosi
+    website: https://gov.house/author/attila-racz-akacosi/
+  year: 2026
+  month: 12
+  publisher:
+    name: GOV.HOUSE Press
+  url: https://gov.house/books/nobody-told-me-i-qualified/
+  keywords:
+  - Public benefits
+  - SNAP
+  - tax credits
+  - child care
+  - United States
+- type: book
+  title: The Paycheck That Disappeared
+  authors:
+  - given-names: Attila
+    family-names: Rácz-Akácosi
+    website: https://gov.house/author/attila-racz-akacosi/
+  year: 2026
+  month: 12
+  publisher:
+    name: GOV.HOUSE Press
+  url: https://gov.house/books/the-paycheck-that-disappeared/
+  keywords:
+  - Take-home pay
+  - household budgets
+  - consumer prices
+  - inflation
+  - United States
+- type: book
+  title: Congratulations, You’ve Been Replaced
+  authors:
+  - given-names: Attila
+    family-names: Rácz-Akácosi
+    website: https://gov.house/author/attila-racz-akacosi/
+  year: 2026
+  month: 12
+  publisher:
+    name: GOV.HOUSE Press
+  url: https://gov.house/books/congratulations-youve-been-replaced/
+  keywords:
+  - Job loss
+  - unemployment insurance
+  - occupational projections
+  - career planning
+  - United States
+- type: book
+  title: The $47,000 Headache
+  authors:
+  - given-names: Attila
+    family-names: Rácz-Akácosi
+    website: https://gov.house/author/attila-racz-akacosi/
+  year: 2026
+  month: 12
+  publisher:
+    name: GOV.HOUSE Press
+  url: https://gov.house/books/the-47000-headache/
+  keywords:
+  - Medical bills
+  - health insurance
+  - hospital financial assistance
+  - appeals
+  - United States
+- type: book
+  title: How Much Does Your ZIP Code Cost You?
+  authors:
+  - given-names: Attila
+    family-names: Rácz-Akácosi
+    website: https://gov.house/author/attila-racz-akacosi/
+  year: 2026
+  month: 12
+  publisher:
+    name: GOV.HOUSE Press
+  url: https://gov.house/books/how-much-does-your-zip-code-cost-you/
+  keywords:
+  - Cost of living
+  - housing
+  - relocation
+  - county data
+  - United States

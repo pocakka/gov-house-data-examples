@@ -26,6 +26,8 @@ Why can two households experience different changes in costs? Pages 36–37 of [
 
 ## Five field guide studies
 
+[Add the library to an OPDS or RSS reader](field-guides/catalog/) · [Download all five books](https://github.com/pocakka/gov-house-data-examples/releases/tag/field-guides-2026-12) · [Author](https://gov.house/author/attila-racz-akacosi/)
+
 [Run the five studies](field-guides/) using the December 2026 research kits. The examples count application labels, compute fixed-basket price changes, compare projected openings with employment change, match hospital prices and reproduce within-metro cost comparisons for four household profiles. Each study links to the relevant guide by Attila Rácz-Akácosi. The books and study kits have their own rights notices.
 
 ## Credit and reuse for the CPI example
