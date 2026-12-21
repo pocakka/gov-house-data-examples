@@ -1,0 +1,115 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "GOV.HOUSE Data API",
+    "description": "Read U.S. price and employment data with links to the original sources. Public JSON supports 30 requests per hour per IP without a key. Credit GOV.HOUSE and the source named in each series. See https://gov.house/data-api/ for terms, rate limits and data notes.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "GOV.HOUSE",
+      "url": "https://gov.house/data-api/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://gov.house/wp-json/gh/v1"
+    }
+  ],
+  "externalDocs": {
+    "url": "https://gov.house/data-api/"
+  },
+  "paths": {
+    "/series": {
+      "get": {
+        "summary": "List all series",
+        "operationId": "listSeries",
+        "responses": {
+          "200": {
+            "description": "Public JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "series": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "key": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "json": {
+                            "type": "string"
+                          },
+                          "page": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/series/{key}": {
+      "get": {
+        "summary": "Read one series with its source and observations",
+        "operationId": "getSeries",
+        "responses": {
+          "200": {
+            "description": "Public JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "key": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "columns": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "points": {
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "items": {}
+                      }
+                    },
+                    "source": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "key",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "unemployment"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "info": {
+    "name": "GOV.HOUSE · U.S. household economics",
+    "description": "Read U.S. price and employment data with links to the original sources. Public JSON supports 30 requests per hour per IP without a key. Credit GOV.HOUSE and the source named in each series. See https://gov.house/data-api/ for terms, rate limits and data notes.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List available series",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "Browse available series keys."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.series).to.be.an(\"array\").that.is.not.empty;",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unemployment rate",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series/unemployment",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "percent · Monthly · U.S. Bureau of Labor Statistics, Employment Situation · https://gov.house/data/unemployment/"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.key).to.eql(\"unemployment\"); pm.expect(data.points).to.be.an(\"array\").that.is.not.empty; pm.expect(data.source.url).to.be.a(\"string\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payroll jobs",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series/payrolls",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "thousands, monthly change · Monthly · U.S. Bureau of Labor Statistics, Current Employment Statistics · https://gov.house/data/payrolls/"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.key).to.eql(\"payrolls\"); pm.expect(data.points).to.be.an(\"array\").that.is.not.empty; pm.expect(data.source.url).to.be.a(\"string\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rent inflation",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series/rent",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "percent, 12-month change · Monthly · Bureau of Labor Statistics, Consumer Price Index (CUUR0000SEHA) · https://gov.house/data/rent/"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.key).to.eql(\"rent\"); pm.expect(data.points).to.be.an(\"array\").that.is.not.empty; pm.expect(data.source.url).to.be.a(\"string\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Electricity prices",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series/electricity-prices",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "$ per kWh · Monthly · Bureau of Labor Statistics, Average Price Data (APU000072610) · https://gov.house/data/electricity-prices/"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.key).to.eql(\"electricity-prices\"); pm.expect(data.points).to.be.an(\"array\").that.is.not.empty; pm.expect(data.source.url).to.be.a(\"string\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Food prices",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series/food-prices",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "percent, 12-month change · Monthly · Bureau of Labor Statistics, Consumer Price Index (CUUR0000SAF11, CUUR0000SEFV) · https://gov.house/data/food-prices/"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.key).to.eql(\"food-prices\"); pm.expect(data.points).to.be.an(\"array\").that.is.not.empty; pm.expect(data.source.url).to.be.a(\"string\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Inflation (CPI)",
+      "request": {
+        "method": "GET",
+        "url": "https://gov.house/wp-json/gh/v1/series/inflation",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "description": "percent, 12-month change · Monthly · U.S. Bureau of Labor Statistics, Consumer Price Index · https://gov.house/data/inflation/"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns public data\", function () {",
+              "  pm.response.to.have.status(200);",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.key).to.eql(\"inflation\"); pm.expect(data.points).to.be.an(\"array\").that.is.not.empty; pm.expect(data.source.url).to.be.a(\"string\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
