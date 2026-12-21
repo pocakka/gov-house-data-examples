@@ -10,6 +10,8 @@ A lower advertised rent can come with higher total costs. A shrinking occupation
 
 Try a 25-minute paired lesson with five editable examples, recorded results and an answer key. Students compare SNAP instructions, price changes, a cash calendar, insurance rates and moving costs. The calculations use only Python 3 and run offline.
 
+[Download the interactive HTML worksheet](https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/GOV-HOUSE-Field-Lab.html) · If the source text appears, save the linked file as HTML and open it locally. You can try the five exercises without installing Python. Answers remain on your device.
+
 [Read the notebook](household-decisions.ipynb) · [View on nbviewer](https://nbviewer.org/github/pocakka/gov-house-data-examples/blob/main/field-guides/household-decisions.ipynb) · [Run a copy in Google Colab](https://colab.research.google.com/github/pocakka/gov-house-data-examples/blob/main/field-guides/household-decisions.ipynb)
 
 ## Download the guides
