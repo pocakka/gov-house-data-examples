@@ -6,6 +6,12 @@ A lower advertised rent can come with higher total costs. A shrinking occupation
 
 [Listen to GOV.HOUSE Field Notes](audio/README.md) · Five short audio exercises with synthetic narration, transcripts and sources.
 
+## Classroom exercise · Five decisions a monthly budget can hide
+
+Try a 25-minute paired lesson with five editable examples, recorded results and an answer key. Students compare SNAP instructions, price changes, a cash calendar, insurance rates and moving costs. The calculations use only Python 3 and run offline.
+
+[Read the notebook](household-decisions.ipynb) · [View on nbviewer](https://nbviewer.org/github/pocakka/gov-house-data-examples/blob/main/field-guides/household-decisions.ipynb) · [Run a copy in Google Colab](https://colab.research.google.com/github/pocakka/gov-house-data-examples/blob/main/field-guides/household-decisions.ipynb)
+
 ## Download the guides
 
 [Choose a PDF or EPUB by title](https://github.com/pocakka/gov-house-data-examples/releases/tag/field-guides-2026-12) or [get the full ZIP](https://github.com/pocakka/gov-house-data-examples/archive/refs/tags/field-guides-2026-12.zip). Open the ZIP’s `field-guides/books` folder for the five guides. Use PDF for fillable forms and EPUB for fixed-layout reading. To run the examples offline, download the study kits separately.
