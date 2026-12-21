@@ -1,0 +1,16 @@
+US-01 | 51 entries | {'Apply for Benefits': 44, 'Apply for SNAP': 1, 'Applying for Assistance': 1, 'Online Application': 5}
+US-02 | A +$65.85 | B +$100.80 | gap $34.95
+US-03 | 42 of 54 declining | 1,373,600 annual openings in that group
+US-04 | 70450 | NewYork-Presbyterian Hudson Valley Hospital minus NewYork-Presbyterian Queens
+        Discounted cash USD: -189.00
+        Payer rate USD: -918.09
+US-04 | 73030 | NewYork-Presbyterian Hudson Valley Hospital minus NewYork-Presbyterian Queens
+        Discounted cash USD: +280.50
+        Payer rate USD: -95.24
+US-04 | 73221 | NewYork-Presbyterian Hudson Valley Hospital minus NewYork-Presbyterian Queens
+        Discounted cash USD: -2111.25
+        Payer rate USD: -2301.20
+US-05 | A | 329/2636 = 12.48%
+US-05 | B | 391/2627 = 14.88%
+US-05 | C | 327/2627 = 12.45%
+US-05 | D | 245/2637 = 9.29%

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "RaczAkacosi2026US01",
+    "type": "book",
+    "title": "Nobody Told Me I Qualified",
+    "author": [
+      {
+        "family": "Rácz-Akácosi",
+        "given": "Attila"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "publisher": "GOV.HOUSE Press",
+    "language": "en-US",
+    "URL": "https://gov.house/books/nobody-told-me-i-qualified/",
+    "number-of-pages": "64"
+  },
+  {
+    "id": "RaczAkacosi2026US02",
+    "type": "book",
+    "title": "The Paycheck That Disappeared",
+    "author": [
+      {
+        "family": "Rácz-Akácosi",
+        "given": "Attila"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "publisher": "GOV.HOUSE Press",
+    "language": "en-US",
+    "URL": "https://gov.house/books/the-paycheck-that-disappeared/",
+    "number-of-pages": "52"
+  },
+  {
+    "id": "RaczAkacosi2026US03",
+    "type": "book",
+    "title": "Congratulations, You’ve Been Replaced",
+    "author": [
+      {
+        "family": "Rácz-Akácosi",
+        "given": "Attila"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "publisher": "GOV.HOUSE Press",
+    "language": "en-US",
+    "URL": "https://gov.house/books/congratulations-youve-been-replaced/",
+    "number-of-pages": "64"
+  },
+  {
+    "id": "RaczAkacosi2026US04",
+    "type": "book",
+    "title": "The $47,000 Headache",
+    "author": [
+      {
+        "family": "Rácz-Akácosi",
+        "given": "Attila"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "publisher": "GOV.HOUSE Press",
+    "language": "en-US",
+    "URL": "https://gov.house/books/the-47000-headache/",
+    "number-of-pages": "60"
+  },
+  {
+    "id": "RaczAkacosi2026US05",
+    "type": "book",
+    "title": "How Much Does Your ZIP Code Cost You?",
+    "author": [
+      {
+        "family": "Rácz-Akácosi",
+        "given": "Attila"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "publisher": "GOV.HOUSE Press",
+    "language": "en-US",
+    "URL": "https://gov.house/books/how-much-does-your-zip-code-cost-you/",
+    "number-of-pages": "76"
+  }
+]

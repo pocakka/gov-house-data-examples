@@ -24,6 +24,10 @@ The local cpi.csv contains year-over-year percentages for all items and core CPI
 
 Why can two households experience different changes in costs? Pages 36–37 of [The Paycheck That Disappeared](https://gov.house/books/the-paycheck-that-disappeared/) compare two $3,000 budgets using six category rates from [BLS Table 2](https://www.bls.gov/news.release/archives/cpi_01132026.htm). The exercise uses hypothetical spending weights. The Python example here compares two published CPI measures and does not recreate either household.
 
-## Credit and reuse
+## Five field guide studies
 
-Source — U.S. Bureau of Labor Statistics, Consumer Price Index, via [GOV.HOUSE](https://gov.house/data/inflation/). GOV.HOUSE calculated the 12-month changes. The derived CSV adds a difference column and explicit missing months. The GOV.HOUSE collection is offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the original agency credit and any notices in the individual response. Do not extend these terms to other third-party material. Recheck the latest data, notices and terms before distributing.
+[Run the five studies](field-guides/) using the December 2026 research kits. The examples count application labels, compute fixed-basket price changes, compare projected openings with employment change, match hospital prices and reproduce within-metro cost comparisons for four household profiles. Each study links to the relevant guide by Attila Rácz-Akácosi. The books and study kits have their own rights notices.
+
+## Credit and reuse for the CPI example
+
+Source — U.S. Bureau of Labor Statistics, Consumer Price Index, via [GOV.HOUSE](https://gov.house/data/inflation/). GOV.HOUSE calculated the 12-month changes. The derived CSV adds a difference column and explicit missing months. The GOV.HOUSE inflation data in this example is offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the original agency credit and any notices in the individual response. Do not extend these terms to other third-party material. Recheck the latest data, notices and terms before distributing.

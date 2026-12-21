@@ -1,0 +1,32 @@
+{
+  "US-01": {
+    "title": "Nobody Told Me I Qualified",
+    "source": "https://gov.house/books/nobody-told-me-i-qualified/",
+    "url": "https://gov.house/wp-content/uploads/gh-books/nobody-told-me-i-qualified/resources.zip",
+    "sha256": "e390f8028aeeadd72a5c6320a3a60b26e55a55984f421d56579270753fe56ed0"
+  },
+  "US-02": {
+    "title": "The Paycheck That Disappeared",
+    "source": "https://gov.house/books/the-paycheck-that-disappeared/",
+    "url": "https://gov.house/wp-content/uploads/gh-books/the-paycheck-that-disappeared/resources.zip",
+    "sha256": "eceb5d56a260df8a8031cc1960bb3bf8ec6a8b41e9b04e92ad2d922325bf45c5"
+  },
+  "US-03": {
+    "title": "Congratulations, You’ve Been Replaced",
+    "source": "https://gov.house/books/congratulations-youve-been-replaced/",
+    "url": "https://gov.house/wp-content/uploads/gh-books/congratulations-youve-been-replaced/resources.zip",
+    "sha256": "787458d2f4d9679bbe9273e9621776260bc1fd5212aef83bc6630d8ef892781d"
+  },
+  "US-04": {
+    "title": "The $47,000 Headache",
+    "source": "https://gov.house/books/the-47000-headache/",
+    "url": "https://gov.house/wp-content/uploads/gh-books/the-47000-headache/resources.zip",
+    "sha256": "6beafa12561ea46e04e44c93c51cdc0e4d429d6aceedf94c995beb1ab813cbbb"
+  },
+  "US-05": {
+    "title": "How Much Does Your ZIP Code Cost You?",
+    "source": "https://gov.house/books/how-much-does-your-zip-code-cost-you/",
+    "url": "https://gov.house/wp-content/uploads/gh-books/how-much-does-your-zip-code-cost-you/resources.zip",
+    "sha256": "ced77812d091c99c38172cbc40259885248f1c93f919c613c337727cc5f63fd4"
+  }
+}
