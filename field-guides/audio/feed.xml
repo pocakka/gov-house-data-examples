@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>GOV.HOUSE Field Notes</title>
+    <description>How do you document a pay cut, compare hospital prices or tell whether moving will pay off? Five short audio guides based on U.S. field guides by Attila Rácz-Akácosi. Each episode includes one exercise and a link to the original book. AI-assisted scripts with synthetic narration.</description>
+    <link>https://github.com/pocakka/gov-house-data-examples/tree/main/field-guides/audio</link>
+    <language>en-US</language>
+    <itunes:author>Attila Rácz-Akácosi | GOV.HOUSE Press</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:image href="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/cover.jpg"/>
+    <itunes:category text="Education">
+      <itunes:category text="How To"/>
+    </itunes:category>
+    <podcast:guid>37f48f77-cff1-5a76-9cd8-cf52b82b5d85</podcast:guid>
+    <item>
+      <title>When the higher rent saves $30 a month</title>
+      <link>https://gov.house/books/how-much-does-your-zip-code-cost-you/</link>
+      <guid isPermaLink="false">gov.house:field-notes:us-05:2026</guid>
+      <description>Put utilities back into two sample listings. In a separate example, work out whether a move pays for itself before the lease ends.
+
+The two lease offers and the moving costs are illustrative. HUD benchmarks are reference amounts. The episode uses the guide’s independent household examples, without county index data.
+
+From How Much Does Your ZIP Code Cost You? by Attila Rácz-Akácosi, pp. 4–5, 42. AI-assisted script with synthetic narration.
+
+Book and resources • https://gov.house/books/how-much-does-your-zip-code-cost-you/
+HUD • Small Area Fair Market Rents • https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html
+Transcript • https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/05-rent.txt</description>
+      <pubDate>Mon, 21 Dec 2026 21:18:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/05-rent.mp3" length="1504324" type="audio/mpeg"/>
+      <itunes:duration>120</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/05-rent.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Which hospital costs less for the same X-ray?</title>
+      <link>https://gov.house/books/the-47000-headache/</link>
+      <guid isPermaLink="false">gov.house:field-notes:us-04:2026</guid>
+      <description>Two published price columns point to different hospitals. Follow one hypothetical deductible calculation and prepare three questions for your insurer.
+
+Outpatient code 73030, files dated March 31, 2026. Aetna Commercial is a broad label. The $187.14 illustration assumes no copay or binding out-of-pocket limit. It is not a quote.
+
+From The $47,000 Headache by Attila Rácz-Akácosi, pp. 34–35. AI-assisted script with synthetic narration.
+
+Book and resources • https://gov.house/books/the-47000-headache/
+NewYork-Presbyterian • hospital price files • https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency
+Transcript • https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/04-x-ray.txt</description>
+      <pubDate>Mon, 21 Dec 2026 21:17:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/04-x-ray.mp3" length="1656196" type="audio/mpeg"/>
+      <itunes:duration>133</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/04-x-ray.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>What if the bill clears before payday?</title>
+      <link>https://gov.house/books/congratulations-youve-been-replaced/</link>
+      <guid isPermaLink="false">gov.house:field-notes:us-03:2026</guid>
+      <description>Build a six-week cash calendar after a layoff. A $100 shortfall vanishes on paper by Friday but still matters on Monday.
+
+In the guide’s example, rent clears in weeks 1 and 5. The week 6 shortfall is for other bills. A forecast below zero does not mean your bank will process the payment.
+
+From Congratulations, You’ve Been Replaced by Attila Rácz-Akácosi, pp. 13–15. AI-assisted script with synthetic narration.
+
+Book and resources • https://gov.house/books/congratulations-youve-been-replaced/
+CFPB • Your Money, Your Goals toolkit • https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/
+Transcript • https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/03-cash-calendar.txt</description>
+      <pubDate>Mon, 21 Dec 2026 21:16:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/03-cash-calendar.mp3" length="1410168" type="audio/mpeg"/>
+      <itunes:duration>112</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/03-cash-calendar.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Why two $3,000 budgets grew $34.95 apart</title>
+      <link>https://gov.house/books/the-paycheck-that-disappeared/</link>
+      <guid isPermaLink="false">gov.house:field-notes:us-02:2026</guid>
+      <description>Trace a $38.40 increase in day care through two hypothetical monthly budgets. Then check your own unit prices.
+
+U.S. city average CPI-U changes, December 2024 to December 2025, unadjusted. The $34.95 is the difference between monthly increases of $100.80 and $65.85.
+
+From The Paycheck That Disappeared by Attila Rácz-Akácosi, pp. 36–37. AI-assisted script with synthetic narration.
+
+Book and resources • https://gov.house/books/the-paycheck-that-disappeared/
+BLS • December 2025 CPI, Table 2 • https://www.bls.gov/news.release/archives/cpi_01132026.htm
+Transcript • https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/02-inflation.txt</description>
+      <pubDate>Mon, 21 Dec 2026 21:15:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/02-inflation.mp3" length="1606244" type="audio/mpeg"/>
+      <itunes:duration>128</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/02-inflation.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>My hours were cut. Where do I apply for SNAP?</title>
+      <link>https://gov.house/books/nobody-told-me-i-qualified/</link>
+      <guid isPermaLink="false">gov.house:field-notes:us-01:2026</guid>
+      <description>Seven of 51 application links used different wording in a USDA directory review. Find the right office and ask how to document your new hours.
+
+Check current instructions with the state agency. The December 2026 count uses the first application link for the 50 states and D.C., excluding the separate New York City entry.
+
+From Nobody Told Me I Qualified by Attila Rácz-Akácosi, pp. 7, 36. AI-assisted script with synthetic narration.
+
+Book and resources • https://gov.house/books/nobody-told-me-i-qualified/
+USDA • SNAP state directory • https://www.fna.usda.gov/snap/state-directory
+Transcript • https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/01-snap.txt</description>
+      <pubDate>Mon, 21 Dec 2026 21:14:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/01-snap.mp3" length="1535080" type="audio/mpeg"/>
+      <itunes:duration>122</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/pocakka/gov-house-data-examples/main/field-guides/audio/01-snap.txt" type="text/plain" language="en"/>
+    </item>
+  </channel>
+</rss>

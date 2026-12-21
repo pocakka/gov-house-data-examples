@@ -1,0 +1,17 @@
+Two hospitals publish prices for the same shoulder X-ray. You pick the cheaper one. Then you look at a different column, and suddenly the other hospital costs less. Which column were you looking at?
+
+This is a short audio guide from GOV.HOUSE, based on The Forty-Seven Thousand Dollar Headache, by Attila Rácz-Akácosi. The narrator is synthetic.
+
+Let's open two New York Presbyterian hospital price files updated on March thirty-first, twenty twenty-six. We're comparing one outpatient service. The procedure code is seven three zero three zero. These are published rates. Nobody has received a bill in this example.
+
+First, the discounted cash prices. At Queens, five hundred seventy-nine dollars and seventy-five cents. At Hudson Valley, eight hundred sixty dollars and twenty-five cents. Queens is cheaper by two hundred eighty dollars and fifty cents.
+
+Now find the listed Aetna Commercial rates. Queens shows five hundred thirty-five dollars and sixty-nine cents. Hudson Valley shows four hundred forty dollars and forty-five cents. On that line, Hudson Valley is cheaper by ninety-five dollars and twenty-four cents.
+
+What might you owe? Suppose your insurer confirms that the Queens rate is the full allowed amount for one covered, in-network service. You have a hundred dollars left on your deductible. After that you pay twenty percent.
+
+Subtract the hundred first. Twenty percent of the remaining four hundred thirty-five dollars and sixty-nine cents is about eighty-seven dollars and fourteen cents. Add your deductible back in. Your share for that one line would be a hundred eighty-seven dollars and fourteen cents.
+
+Before a planned scan, ask for the procedure code and location. Call your insurer. Is this facility in my network? Is the doctor reading the image in my network too? Do I need prior approval?
+
+Ask for a written estimate that spells out any separate reading or facility fees. Pages thirty-four and thirty-five show both price columns. The original hospital source is in the notes.

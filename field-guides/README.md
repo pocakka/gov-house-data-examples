@@ -4,6 +4,8 @@ By [Attila Rácz-Akácosi](https://gov.house/author/attila-racz-akacosi/) · GOV
 
 A lower advertised rent can come with higher total costs. A shrinking occupation can still have job openings. Each of these five short exercises checks one claim from a [U.S. field guide](https://gov.house/books/) against the data behind it.
 
+[Listen to GOV.HOUSE Field Notes](audio/README.md) · Five short audio exercises with synthetic narration, transcripts and sources.
+
 ## Download the guides
 
 [Choose a PDF or EPUB by title](https://github.com/pocakka/gov-house-data-examples/releases/tag/field-guides-2026-12) or [get the full ZIP](https://github.com/pocakka/gov-house-data-examples/archive/refs/tags/field-guides-2026-12.zip). Open the ZIP’s `field-guides/books` folder for the five guides. Use PDF for fillable forms and EPUB for fixed-layout reading. To run the examples offline, download the study kits separately.
